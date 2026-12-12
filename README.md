@@ -1,2 +1,3 @@
 # lite-runner-422c
-Automated task runner utilities
+
+Lightweight task runner utilities.
